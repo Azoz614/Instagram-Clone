@@ -1,0 +1,144 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "Umes",
+        "fullName": "Ashokan Umeskanth",
+        "profile_pic": "src/assets/profile1.jpeg",
+        "verified": true
+      },
+      "image": "src/assets/post1.jpeg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "location": "Bali, Indonesia",
+      "likes": 1280,
+      "saved": 320,
+      "comments": [
+        {
+          "id": 1,
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "id": 2,
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        },
+        {
+          "id": 3,
+          "user": "emma",
+          "comment": "Love this ❤️"
+        }
+      ],
+      "timestamp": "2026-07-14T08:30:00Z"
+    },
+
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "emma",
+        "fullName": "Emma Watson",
+        "profile_pic": "src/assets/profile2.jpeg",
+        "verified": false
+      },
+      "image": "src/assets/post2.jpeg",
+      "caption": "Morning coffee ☕",
+      "location": "London",
+      "likes": 890,
+      "saved": 160,
+      "comments": [
+        {
+          "id": 1,
+          "user": "john_doe",
+          "comment": "Looks delicious 😍"
+        },
+        {
+          "id": 2,
+          "user": "alex",
+          "comment": "Enjoy your coffee ☕"
+        }
+      ],
+      "timestamp": "2026-07-14T09:20:00Z"
+    },
+
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "alex",
+        "fullName": "Alex Smith",
+        "profile_pic": "src/assets/profile3.jpeg",
+        "verified": false
+      },
+      "image": "src/assets/post3.jpeg",
+      "caption": "Coding React all day 💻🔥",
+      "location": "Colombo",
+      "likes": 560,
+      "saved": 95,
+      "comments": [
+        {
+          "id": 1,
+          "user": "john_doe",
+          "comment": "Nice setup!"
+        },
+        {
+          "id": 2,
+          "user": "emma",
+          "comment": "Keep learning 🚀"
+        }
+      ],
+      "timestamp": "2026-07-13T18:00:00Z"
+    }
+  ],
+
+  "stories": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "profile_pic": "src/assets/profile1.jpeg"
+    },
+    {
+      "id": 2,
+      "username": "emma",
+      "profile_pic": "src/assets/profile2.jpeg"
+    },
+    {
+      "id": 3,
+      "username": "alex",
+      "profile_pic": "src/assets/profile3.jpeg"
+    },
+    {
+      "id": 4,
+      "username": "jessica",
+      "profile_pic": "src/assets/profile4.jpeg"
+    },
+    {
+      "id": 5,
+      "username": "david",
+      "profile_pic": "src/assets/profile5.jpeg"
+    }
+  ],
+
+  "suggestions": [
+    {
+      "id": 201,
+      "username": "jessica",
+      "profile_pic": "src/assets/profile4.jpeg",
+      "mutual": "Followed by Alex + 5 more"
+    },
+    {
+      "id": 202,
+      "username": "david",
+      "profile_pic": "src/assets/profile5.jpeg",
+      "mutual": "New to Instagram"
+    },
+    {
+      "id": 203,
+      "username": "olivia",
+      "profile_pic": "src/assets/profile6.jpeg",
+      "mutual": "Followed by Emma"
+    }
+  ]
+}
