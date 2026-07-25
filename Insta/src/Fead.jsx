@@ -1,11 +1,11 @@
 import React from 'react'
-import Strorie from './Strorie'
+import Stories from './Stories'
 import Posts from './Posts'
 
 function Fead() {
   return (
     <div>
-        <Strorie/>
+        <Stories/>
         <Posts/>
     </div>
   )

@@ -28,3 +28,81 @@
   width: 300px;
   height: auto;
 }
+
+.count{
+  margin-left : -5px;
+  margin-right : 20px;
+}
+
+.save{
+  margin-left : 70px;
+  padding-right : -10px;
+}
+
+.suggestion{
+  width : 75%;
+  
+}
+
+.suggestion .dp{
+  margin-top : 0 !important;
+}
+
+.stories-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 15px;
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  scrollbar-width: none;
+}
+
+.stories-container::-webkit-scrollbar {
+  display: none;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.story-border {
+  width: 72px;
+  height: 72px;
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-img {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.story-name {
+  margin-top: 6px;
+  font-size: 12px;
+  width: 70px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

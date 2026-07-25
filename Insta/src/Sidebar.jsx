@@ -2,8 +2,8 @@ import React from 'react'
 
 function Sidebar() {
   return (
-    <div className="m-3 fw-medium">
-     <div className="d-flex flex-column gap-3">
+    <div className="m-3 fw-medium ">
+     <div className="d-flex flex-column gap-3 position-fixed top-0">
         <img className = "logo-txt" src="src/assets/insta-text.webp" alt="Instagram Text" />
         <div><i className="bi bi-house-door"></i>Home</div>
         <div ><i className="bi bi-search-heart"></i>Search</div>

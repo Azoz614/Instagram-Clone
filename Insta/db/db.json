@@ -120,24 +120,35 @@
       "profile_pic": "src/assets/profile5.jpeg"
     }
   ],
+  "profile": {
+    "id": 101,
+    "username": "Umes",
+    "fullName": "Ashokan Umeskanth",
+    "profile_pic": "src/assets/profile1.jpeg",
+    "bio": "Photographer | Traveler | Nature Lover",
+    "website": "https://www.ashokanphotography.com",
+    "posts_count": 120,
+    "followers_count": 1500,
+    "following_count": 300
+  },
 
   "suggestions": [
     {
       "id": 201,
       "username": "jessica",
-      "profile_pic": "src/assets/profile4.jpeg",
+      "profile_pic": "src/assets/profile2.jpeg",
       "mutual": "Followed by Alex + 5 more"
     },
     {
       "id": 202,
       "username": "david",
-      "profile_pic": "src/assets/profile5.jpeg",
+      "profile_pic": "src/assets/profile3.jpeg",
       "mutual": "New to Instagram"
     },
     {
       "id": 203,
       "username": "olivia",
-      "profile_pic": "src/assets/profile6.jpeg",
+      "profile_pic": "src/assets/profile1.jpeg",
       "mutual": "Followed by Emma"
     }
   ]
